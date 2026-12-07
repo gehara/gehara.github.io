@@ -7,7 +7,9 @@ title = "Software"
 <img src="/images/pipemaster_logo.png" alt="PipeMaster" style="float:left; margin-right:25px; margin-bottom:10px; width:150px;">
 
 An R package to build and simulate coalescent models for population
-genetic and demographic inference.
+genetic and demographic inference. Adopted by at least 32 independent
+research groups worldwide and used in approximately 45 published studies,
+including 23 papers from our own lab.
 
 **Features:**
 - Coalescent simulation via msABC and scrm backends

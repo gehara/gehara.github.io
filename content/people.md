@@ -14,7 +14,7 @@ title = "People"
 
 Department of Earth and Environmental Sciences, Rutgers University-Newark
 
-I investigate how speciation mechanisms work across the tree of life, integrating Population Genetics, Molecular Ecology and Historical Biogeography with Genomics and Bioinformatics tools.
+I investigate how speciation mechanisms work across the tree of life, integrating Population Genetics, Molecular Ecology and Historical Biogeography with Genomics and Bioinformatics tools. I was the keynote speaker at the 2nd Brazilian Congress of Evolutionary Biology (2026).
 
 [Google Scholar](https://scholar.google.com/citations?hl=en&user=lYIUAmYAAAAJ) |
 [ResearchGate](https://www.researchgate.net/profile/Marcelo-Gehara) |
