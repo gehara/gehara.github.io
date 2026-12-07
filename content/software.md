@@ -16,3 +16,16 @@ genetic and demographic inference.
 - Support for RADseq and whole-genome sequence data
 
 [GitHub Repository](https://github.com/gehara/PipeMaster)
+
+<div style="clear:both;"></div>
+
+---
+
+## Interactive population-genetics simulators
+
+Teaching apps built for the Evolution course. They run R directly in your browser, with nothing to install; the first one takes a few seconds to load.
+
+- [Hardy-Weinberg equilibrium](/popgen/hardy-weinberg/): compare observed genotype counts with the p² : 2pq : q² expectation.
+- [Natural selection](/popgen/selection/): set the fitness of each genotype and follow allele and genotype frequencies, including the peppered moth and sickle-cell examples.
+- [Genetic drift](/popgen/drift/): many small populations at once, with fixation, loss of heterozygosity, Buri's experiment, and drift combined with selection.
+- [Drift is sampling error](/popgen/drift-sampling/): how far allele frequency can move in one generation in small and large populations.

@@ -20,14 +20,7 @@ Upper-level course incorporating book readings with in-class discussion, challen
 
 R programming, population genetic simulations, statistical inference, and landscape genetics. Designed to train graduate students in the quantitative and programming skills essential for modern ecological and evolutionary research.
 
-### Interactive simulators
-
-Population-genetics models built for the Evolution course. They run R directly in your browser, with nothing to install; the first one takes a few seconds to load.
-
-- [Hardy-Weinberg equilibrium](/popgen/hardy-weinberg/): compare observed genotype counts with the p² : 2pq : q² expectation.
-- [Natural selection](/popgen/selection/): set the fitness of each genotype and follow allele and genotype frequencies, including the peppered moth and sickle-cell examples.
-- [Genetic drift](/popgen/drift/): many small populations at once, with fixation, loss of heterozygosity, Buri's experiment, and drift combined with selection.
-- [Drift is sampling error](/popgen/drift-sampling/): how far allele frequency can move in one generation in small and large populations.
+Interactive population-genetics simulators built for the Evolution course are on the [Software](/software/) page.
 
 ---
 
